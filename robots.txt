@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pineapplepublications.co.uk/sitemap.xml
