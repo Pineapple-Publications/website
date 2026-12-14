@@ -323,3 +323,8 @@ p.todo, div.todo { display: block; padding: .8rem 1rem; margin: 1rem 0; }
 .map-fig { margin: 1.6rem 0; }
 .phobos-open { font-family: var(--head); font-size: 1.25rem; line-height: 1.35; }
 @media (max-width: 40rem) { .illus-pair { grid-template-columns: 1fr; } }
+
+/* Home hero artwork (landscape painting) */
+.hero-art { margin: 0; }
+.hero-art img { width: 100%; height: auto; display: block; border: 1px solid var(--rule); box-shadow: 0 12px 30px rgba(60,40,20,.18); }
+.hero-art figcaption { font-size: .85rem; color: var(--ink-soft); font-style: italic; padding-top: .5rem; text-align: center; }
