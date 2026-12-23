@@ -294,8 +294,12 @@ p.todo, div.todo { display: block; padding: .8rem 1rem; margin: 1rem 0; }
 @media (max-width: 34rem) { .pp-vol, .pp-vol.pp-lead { grid-template-columns: 1fr; } .pp-cover { max-width: 10rem; } }
 .pp-launch { grid-template-columns: repeat(3, 1fr); }
 .pp-vol:not(.pp-lead) { grid-template-columns: 1fr; }
-.pp-vol:not(.pp-lead) .pp-cover { max-width: 9rem; }
+.pp-vol:not(.pp-lead) .pp-cover { max-width: 11.5rem; }
+.pp-cover figure { margin: 0; }
+.pp-cover img { width: 100%; height: auto; border: 1px solid var(--rule); box-shadow: 0 8px 22px rgba(60,40,20,.25); }
+.pp-cover figcaption { margin-top: .4rem; font-size: .78rem; font-style: italic; color: var(--ink-soft); text-align: center; }
 @media (max-width: 52rem) { .pp-launch { grid-template-columns: 1fr; } }
+@media (max-width: 34rem) { .pp-cover, .pp-vol:not(.pp-lead) .pp-cover { max-width: 12.5rem; } }
 
 .draft-banner { margin: 0; padding: .55rem 1rem; background: #7a2639; color: #f5eedf; font-size: .9rem; text-align: center; }
 .draft-banner strong { font-weight: 600; }
