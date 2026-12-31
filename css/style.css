@@ -276,6 +276,7 @@ p.todo, div.todo { display: block; padding: .8rem 1rem; margin: 1rem 0; }
 .backcover .bc-q { font-family: var(--head); font-size: 1.7rem; line-height: 1.3; }
 .backcover .bc-end { font-family: var(--head); font-style: italic; font-size: 1.3rem; margin-bottom: 0; }
 .pp-launch { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem; }
+.pp-launch + p { margin-top: 1.6rem; }
 .pp-vol { display: grid; grid-template-columns: 9rem 1fr; gap: 1.4rem; background: var(--paper); border: 1px solid var(--rule); padding: 1.3rem; align-items: start; }
 .pp-vol.pp-lead { grid-column: 1 / -1; grid-template-columns: 12rem 1fr; }
 .pp-vol h3 { font-size: 1.5rem; margin-bottom: .6rem; }
